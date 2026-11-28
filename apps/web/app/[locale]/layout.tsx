@@ -64,7 +64,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
     >
       <body className="flex min-h-dvh flex-col">
         <NextIntlClientProvider>
-          {/* Formes de photo (accueil, en-têtes des pages vitrines, bandeau de clôture) : une seule fois par page. */}
+          {/* Formes de photo (accueil, en-têtes des pages vitrines) : une seule fois par page. */}
           <PhotoShapes />
           <DemoBanner />
           <SiteHeader />

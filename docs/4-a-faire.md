@@ -8,7 +8,7 @@
 
 ## Tout de suite
 
-- [ ] 🔴 **Publication du site depuis `main`** : console Firebase → App Hosting → le backend du site → Paramètres →
+- [x] 🔴 **Publication du site depuis `main`** (fait le 28 novembre) : console Firebase → App Hosting → le backend du site → Paramètres →
   branche de publication : remplacer `claude/dazzling-ramanujan-b80cb8` par **`main`**. (Les anciennes branches
   seront supprimées ensuite ; leur historique reste dans la branche `archive`.)
 - [ ] 🟢 **Identifiant Instagram** : la pastille « Suivez-nous sur Instagram » devient un lien dès qu'il est renseigné
