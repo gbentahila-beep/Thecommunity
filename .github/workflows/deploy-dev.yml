@@ -6,7 +6,7 @@ name: Déploiement — projet d'essai
 # Ne fait rien tant que le secret FIREBASE_SERVICE_ACCOUNT_DEV n'existe pas.
 on:
   push:
-    branches: [claude/dazzling-ramanujan-b80cb8]
+    branches: [main]
   workflow_dispatch:
 
 concurrency:

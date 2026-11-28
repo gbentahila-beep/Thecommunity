@@ -4,7 +4,7 @@ name: Diagnostic — App Hosting (projet d'essai)
 # et affiche la fin du journal de build (lecture seule, aucune modification).
 on:
   push:
-    branches: [claude/dazzling-ramanujan-b80cb8]
+    branches: [main]
   workflow_dispatch:
 
 jobs:

@@ -5,7 +5,7 @@ name: Diagnostic — erreurs serveur (projet d'essai)
 on:
   workflow_dispatch:
   push:
-    branches: [claude/dazzling-ramanujan-b80cb8]
+    branches: [main]
     paths: [.github/workflows/diagnostic-erreurs.yml]
 
 jobs:

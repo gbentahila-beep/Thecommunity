@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /*
- * Charte Wenzy, direction « Coucher de soleil » (docs/marque/wenzy/brand-book.html).
+ * Charte Wenzy : voir docs/3-marque-et-design.md.
  * Crème et encre, une seule couleur forte : le dégradé corail → violet. Titres en Newsreader (gras pour les grands titres), texte en Inter.
  * L'échelle « brand » : 900 = encre (texte fort, fonds sombres), 700 = violet profond lisible sur crème (liens, accents),
  * 500 = violet de la marque (décor), 50 à 200 = lilas clairs (surfaces, survols).
