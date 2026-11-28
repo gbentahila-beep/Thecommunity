@@ -1,6 +1,7 @@
 # 3 — Marque et direction artistique (état au 28 novembre 2026)
 
-> La charte telle qu'elle est appliquée sur le site. Toute nouvelle page suit ces règles : le site doit rester
+> La charte telle qu'elle est appliquée sur le site. Version illustrée (captures, couleurs, Babs) :
+> [`docs/charte/index.html`](charte/index.html). Toute nouvelle page suit ces règles : le site doit rester
 > homogène, sur téléphone comme sur ordinateur.
 
 ## L'identité

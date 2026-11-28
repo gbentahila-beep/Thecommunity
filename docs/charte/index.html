@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Charte du site Wenzy</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Inter:wght@400;500;600;700&family=Caveat:wght@700&display=swap">
+<style>
+/* Mise en page : une charte en planches (identité, couleurs, typographie, signature, composants, mots, règles d'or),
+   chaque planche = texte court + vraies captures du site. Univers volontairement unique : celui du site (crème clair). */
+:root{
+  --base:#fbf7f2; --voile:linear-gradient(180deg,#fbf7f2 0%,#fbece9 28%,#f4ecfb 72%,#fbf7f2 100%);
+  --ink:#141414; --muted:#66625c; --line:#e7ddd0; --coral:#ff6a4d; --violet:#c25be8; --deep:#8a35b5;
+  --peach:#ffe3d8; --lilac:#efe1fb; --card:#ffffff;
+  --grad:linear-gradient(100deg,#ff6a4d,#c25be8);
+  --serif:Newsreader,Georgia,serif; --sans:Inter,system-ui,sans-serif; --hand:Caveat,cursive;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.02em;line-height:1.06;margin:0;text-wrap:balance}
+p{margin:0}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+.lead{color:var(--muted);font-size:1.06rem;max-width:68ch}
+/* couverture */
+.cover{background:radial-gradient(560px 340px at 100% 0%,var(--lilac),transparent 65%),radial-gradient(520px 320px at 0% 0%,var(--peach),transparent 60%),var(--base);padding-block:64px 56px}
+.cover h1{font-size:clamp(2.6rem,7vw,4.6rem);margin-top:14px}
+.spark{display:inline-block;width:.5em;transform:translateY(-.2em) rotate(18deg);vertical-align:top;margin-left:.08em}
+.cover .sig{font-family:var(--hand);font-size:2rem;margin-top:18px}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+nav.toc a{font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;background:#fff;border-radius:999px;padding:8px 15px;box-shadow:inset 0 0 0 1px var(--line)}
+nav.toc a:focus-visible{outline:2px solid var(--deep);outline-offset:2px}
+/* planches */
+.plate{padding-block:64px}
+.plate.voile{background:var(--voile)}
+.plate-head{display:grid;gap:10px;margin-bottom:28px}
+.plate-head h2{font-size:clamp(1.9rem,4vw,2.6rem)}
+.num{font-family:var(--serif);font-size:15px;color:var(--deep);font-weight:600}
+.grid2{display:grid;gap:20px}@media(min-width:860px){.grid2{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border-radius:24px;box-shadow:0 1px 2px rgba(20,20,20,.03),0 18px 40px -26px rgba(20,20,20,.38);padding:22px}
+.card h3{font-size:1.35rem;margin-bottom:6px}
+ul.rules{margin:10px 0 0;padding-left:1.1em;display:grid;gap:6px;color:#2b2926}
+/* couleurs */
+.swatches{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.sw{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 18px 40px -30px rgba(20,20,20,.4)}
+.sw i{display:block;height:92px}
+.sw div{padding:12px 14px;font-size:13px}.sw b{display:block;font-size:14px}.sw code{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:var(--muted)}
+/* typo */
+.type{display:grid;gap:16px}
+.type .t1{font-family:var(--serif);font-size:clamp(2.4rem,6vw,3.5rem);font-weight:600;letter-spacing:-.025em;line-height:1}
+.type .t2{font-family:var(--serif);font-size:clamp(1.9rem,4vw,2.5rem);font-weight:600}
+.type .t3{font-family:var(--sans);font-size:17px}
+.type .t4{font-family:var(--hand);font-size:2rem;font-weight:700}
+.type small{display:block;font-family:var(--sans);font-size:12px;color:var(--muted);font-weight:500;letter-spacing:0}
+/* captures */
+.shots{display:grid;gap:18px;align-items:start}@media(min-width:860px){.shots{grid-template-columns:minmax(0,2.4fr) minmax(0,1fr)}}
+figure{margin:0;display:grid;gap:8px;min-width:0}
+.shot{border-radius:18px;overflow:hidden;box-shadow:0 18px 40px -26px rgba(20,20,20,.45);background:#fff}
+.shot img{display:block;width:100%;height:auto}
+.phone{border:6px solid #141414;border-radius:30px;max-width:300px;width:100%;margin:0 auto}
+figcaption{font-size:13px;color:var(--muted)}
+.feature{display:grid;gap:14px;margin-top:34px}
+.feature h3{font-size:1.5rem}
+/* composants vivants */
+.demo{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;font-weight:600;font-size:15px;padding:13px 22px;color:var(--ink);text-decoration:none}
+.btn.pri{background:var(--grad);box-shadow:0 12px 26px -12px rgba(194,91,232,.7)}
+.btn.sec{background:#fff;box-shadow:inset 0 0 0 1.5px var(--ink)}
+.chip{border-radius:999px;padding:8px 15px;font-size:14px;font-weight:500;background:#fff;box-shadow:inset 0 0 0 1px var(--line)}
+.chip.on{background:var(--ink);color:#fff;box-shadow:none}
+.bub{width:48px;height:48px;border-radius:50%;display:grid;place-items:center}
+.bub.p{background:radial-gradient(circle at 30% 30%,#fff,var(--peach))}.bub.l{background:radial-gradient(circle at 30% 30%,#fff,var(--lilac))}.bub.g{background:var(--grad);color:#fff}
+.step{width:28px;height:28px;border-radius:50%;background:var(--grad);color:#fff;font-weight:700;font-size:14px;display:grid;place-items:center}
+.emb{position:relative;width:150px;height:110px;margin:10px}
+.emb::before{content:"";position:absolute;inset:-9px;border-radius:26px;background:var(--peach);transform:rotate(-3deg)}
+.emb span{position:absolute;inset:0;border-radius:22px;background:linear-gradient(135deg,#c9a77e,#7a5136);box-shadow:0 18px 40px -26px rgba(20,20,20,.5)}
+/* mots */
+.words{display:grid;gap:12px}@media(min-width:760px){.words{grid-template-columns:1fr 1fr}}
+.do,.dont{border-radius:20px;padding:16px 18px;background:#fff}
+.do{box-shadow:inset 0 0 0 1.5px #9fd8b8}.dont{box-shadow:inset 0 0 0 1.5px #f2b5a6}
+.do b,.dont b{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+.do b{color:#1f7a4c}.dont b{color:#b8381f}
+footer.end{padding-block:48px 80px;background:linear-gradient(180deg,#fbf7f2 0%,#f8eef4 60%,#f3ecfb 100%)}
+footer.end .sig{font-family:var(--hand);font-size:2rem}
+@media (prefers-reduced-motion:no-preference){.shot img{transition:transform .5s}.shot:hover img{transform:scale(1.01)}}
+.babs{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}
+.bab{background:#fff;border-radius:22px;padding:14px 12px 16px;text-align:center;box-shadow:0 18px 40px -30px rgba(20,20,20,.4)}
+.bab img{width:84px;height:auto;display:block;margin:0 auto 8px}
+.bab b{display:block;font-family:var(--serif);font-size:1.2rem}.bab span{display:block;font-size:12.5px;color:var(--muted);line-height:1.4}
+.bab i{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:middle;margin-right:5px}
+</style>
+</head>
+<body>
+
+<header class="cover">
+  <div class="wrap">
+    <p class="eyebrow">Charte du site · état au 28 novembre 2026</p>
+    <h1>La charte <span class="grad">Wenzy<svg class="spark" viewBox="0 0 64 64" fill="none" stroke="#ff6a4d" stroke-width="6" stroke-linecap="round" aria-hidden="true"><path d="M12 10l8 15M33 4v17M53 13l-10 13"/></svg></span></h1>
+    <p class="lead" style="margin-top:14px">Direction artistique « Soleil de Casa », telle qu'elle est appliquée sur le site aujourd'hui. Toutes les captures viennent du site en ligne, avec vos vrais rendez-vous. C'est la seule référence : toute nouvelle page suit ces règles.</p>
+    <p class="sig grad">Your people are out there.</p>
+    <nav class="toc" aria-label="Planches">
+      <a href="#identite">Identité</a><a href="#couleurs">Couleurs</a><a href="#typo">Typographie</a><a href="#signature">Signature</a><a href="#composants">Composants</a><a href="#babs">Les Babs</a><a href="#mots">Les mots</a>
+    </nav>
+  </div>
+</header>
+
+<section id="identite" class="plate" aria-labelledby="t-id">
+  <div class="wrap">
+    <div class="plate-head"><span class="num">01</span><h2 id="t-id">L'identité</h2><p class="lead">Wenzy organise chaque semaine, à Casablanca, des rendez-vous en petit groupe pour rencontrer de nouvelles personnes. Le site doit donner envie de sortir, pas ressembler à une application de réservation.</p></div>
+    <div class="grid2">
+      <div class="card"><h3>Nom et signature</h3><ul class="rules"><li><b>Wenzy</b> : « wen » en noir, « zy » manuscrit en dégradé corail → violet.</li><li>En arabe : وينزي (à faire relire avant impression).</li><li>Signature, toujours en anglais : « Your people are out there. »</li><li>Fichiers du logo : kit presse du site (encre, crème, noir, icône).</li></ul></div>
+      <div class="card"><h3>Le ton</h3><ul class="rules"><li>Chaleureux, convivial, premium. Jamais niais.</li><li>On parle de rencontres et de sorties, pas de « réservations ».</li><li>Les Babs (sept petits personnages, un par univers) remplissent les écrans vides et ponctuent quelques titres.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="couleurs" class="plate voile" aria-labelledby="t-col">
+  <div class="wrap">
+    <div class="plate-head"><span class="num">02</span><h2 id="t-col">Les couleurs</h2><p class="lead">Une seule base partout. Une section sur deux reçoit le voile pêche-lilas, en long fondu : jamais de ligne de coupure entre les sections, et plus de fond noir.</p></div>
+    <div class="swatches">
+      <div class="sw"><i style="background:#fbf7f2;box-shadow:inset 0 -1px 0 var(--line)"></i><div><b>Crème clair</b><code>#FBF7F2</code><br>Base de toutes les pages</div></div>
+      <div class="sw"><i style="background:linear-gradient(180deg,#fbece9,#f4ecfb)"></i><div><b>Voile</b><code>#FBECE9 → #F4ECFB</code><br>Une section sur deux</div></div>
+      <div class="sw"><i style="background:var(--grad)"></i><div><b>Dégradé de marque</b><code>#FF6A4D → #C25BE8</code><br>Bouton principal, mot clé</div></div>
+      <div class="sw"><i style="background:#141414"></i><div><b>Encre</b><code>#141414</code><br>Textes, onglet actif</div></div>
+      <div class="sw"><i style="background:#ffe3d8"></i><div><b>Pêche</b><code>#FFE3D8</code><br>Ronds d'icônes, fond emboîté</div></div>
+      <div class="sw"><i style="background:#efe1fb"></i><div><b>Lilas</b><code>#EFE1FB</code><br>Ronds d'icônes, fond emboîté</div></div>
+      <div class="sw"><i style="background:linear-gradient(105deg,#fff4ee,#fbeef6 45%,#efe5ff)"></i><div><b>Bandeau</b><code>#FFF4EE → #EFE5FF</code><br>Clôture, encadrés forts</div></div>
+      <div class="sw"><i style="background:#fff;box-shadow:inset 0 -1px 0 var(--line)"></i><div><b>Blanc</b><code>#FFFFFF</code><br>Toutes les cartes</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="typo" class="plate" aria-labelledby="t-typo">
+  <div class="wrap">
+    <div class="plate-head"><span class="num">03</span><h2 id="t-typo">La typographie</h2><p class="lead">Titres centrés sur les pages vitrines, à gauche sur les pages de contenu ; l'introduction suit toujours son titre.</p></div>
+    <div class="card type">
+      <p class="t1">Your people <span class="grad">are out there.</span><small>Titre de page · Newsreader 38 px téléphone / 56 px ordinateur · le mot clé au dégradé</small></p>
+      <p class="t2">Trois univers, une même communauté<small>Titre de section · Newsreader 30 / 40 px</small></p>
+      <p class="t3">Chaque semaine à Casablanca : des tables autour d'un dîner, d'un café ou d'un brunch, une activité, et de temps en temps un événement.<small>Texte · Inter 16 à 18 px · arabe : Amiri et IBM Plex Sans Arabic</small></p>
+      <p class="t4 grad">Il ne manque plus que vous.<small>Manuscrit · Caveat, seulement pour la signature et la légende des Babs</small></p>
+    </div>
+  </div>
+</section>
+
+<section id="signature" class="plate voile" aria-labelledby="t-sig">
+  <div class="wrap">
+    <div class="plate-head"><span class="num">04</span><h2 id="t-sig">Les éléments de signature</h2><p class="lead">Ce qui rend Wenzy reconnaissable au premier coup d'œil. Chacun a sa règle d'emploi.</p></div>
+
+    <div class="feature">
+      <h3>La photo du haut, en forme libre</h3>
+      <p class="lead">Accueil et pages vitrines (Comment ça marche, À propos, Abonnement, Avis). Sur ordinateur, elle part du coin haut droit et passe derrière le menu ; sur téléphone, bord ondulé. Trait souligné en dégradé sous le titre.</p>
+      <div class="shots">
+        <figure><div class="shot"><img src="imgch/hero-d.jpg" alt="Accroche de l'accueil sur ordinateur, photo en forme libre" loading="lazy"></div><figcaption>Accueil · ordinateur</figcaption></figure>
+        <figure><div class="shot phone"><img src="imgch/hero-m.jpg" alt="Accroche de l'accueil sur téléphone" loading="lazy"></div><figcaption>Accueil · téléphone</figcaption></figure>
+      </div>
+      <div class="shots">
+        <figure><div class="shot"><img src="imgch/pagehero-d.jpg" alt="En-tête photo de Comment ça marche sur ordinateur" loading="lazy"></div><figcaption>Page vitrine · ordinateur</figcaption></figure>
+        <figure><div class="shot phone"><img src="imgch/pagehero-m.jpg" alt="En-tête photo de Comment ça marche sur téléphone" loading="lazy"></div><figcaption>Page vitrine · téléphone</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="feature">
+      <h3>Les étincelles corail</h3>
+      <p class="lead"><b>Une seule par page</b>, collée au dernier mot du titre principal, comme un éclat. Jamais sur une photo, dans un coin vide ou dans un panneau.</p>
+    </div>
+
+    <div class="feature">
+      <h3>Les pages de texte : halos, sans photo</h3>
+      <p class="lead">Pages de texte, blog, aide, espace membre, menus : halos pêche et lilas en haut, titre à gauche.</p>
+      <div class="shots">
+        <figure><div class="shot"><img src="imgch/texte-d.jpg" alt="En-tête d'une page de texte avec halos" loading="lazy"></div><figcaption>Conditions générales · ordinateur</figcaption></figure>
+        <figure><div class="shot phone"><img src="imgch/texte-m.jpg" alt="En-tête d'une page de texte sur téléphone" loading="lazy"></div><figcaption>Téléphone</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="feature">
+      <h3>Les photos emboîtées</h3>
+      <p class="lead">Une photo posée sur un fond pêche ou lilas légèrement tourné. <b>Réservée aux photos seules</b> : histoire d'À propos, cartes des formats, « Pourquoi venir », guide du blog, couverture d'article, connexion. Jamais sur les cartes de rendez-vous, Découvrir, la galerie ni la photo du haut.</p>
+      <div class="shots">
+        <figure><div class="shot"><img src="imgch/formats-d.jpg" alt="Cartes des formats, photos emboîtées" loading="lazy"></div><figcaption>Les formats · ordinateur</figcaption></figure>
+        <figure><div class="shot phone"><img src="imgch/formats-m.jpg" alt="Cartes des formats sur téléphone, défilement horizontal" loading="lazy"></div><figcaption>Téléphone : défilement horizontal</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="feature">
+      <h3>Le bandeau de clôture</h3>
+      <p class="lead">La photo de groupe face à la mosquée Hassan II, ciel retiré, posée sur le bandeau pêche-lilas. Fin de l'accueil, de Comment ça marche, d'À propos et d'Abonnement.</p>
+      <div class="shots">
+        <figure><div class="shot"><img src="imgch/cloture-d.jpg" alt="Bandeau de clôture sur ordinateur" loading="lazy"></div><figcaption>Ordinateur</figcaption></figure>
+        <figure><div class="shot phone"><img src="imgch/cloture-m.jpg" alt="Bandeau de clôture sur téléphone, le minaret dépasse" loading="lazy"></div><figcaption>Téléphone : le minaret dépasse du bord</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="feature">
+      <h3>Le panneau clair</h3>
+      <p class="lead">Pour les blocs forts (la sécurité) : panneau lilas-pêche clair, cartes blanches, ronds en dégradé.</p>
+      <div class="shots">
+        <figure><div class="shot"><img src="imgch/securite-d.jpg" alt="Panneau sécurité clair sur ordinateur" loading="lazy"></div><figcaption>Ordinateur</figcaption></figure>
+        <figure><div class="shot phone"><img src="imgch/securite-m.jpg" alt="Panneau sécurité clair sur téléphone" loading="lazy"></div><figcaption>Téléphone</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="composants" class="plate" aria-labelledby="t-comp">
+  <div class="wrap">
+    <div class="plate-head"><span class="num">05</span><h2 id="t-comp">Les composants</h2><p class="lead">Cartes blanches très arrondies, ombre douce. Un seul modèle de chaque élément pour tout le site.</p></div>
+    <div class="grid2">
+      <div class="card"><h3>Boutons</h3><p class="lead" style="font-size:15px">Texte encre sur le dégradé : le blanc se lit mal sur le corail.</p><div class="demo" style="margin-top:14px"><span class="btn pri">Voir les dates →</span><span class="btn sec">Voir les expériences</span></div></div>
+      <div class="card"><h3>Pastilles</h3><p class="lead" style="font-size:15px">Onglets, filtres, ville, calendrier : blanc cerclé, encre quand choisi.</p><div class="demo" style="margin-top:14px"><span class="chip on">Tout</span><span class="chip">Tables</span><span class="chip">Activités</span><span class="chip">Événements</span></div></div>
+      <div class="card"><h3>Ronds d'icônes et étapes</h3><p class="lead" style="font-size:15px">Pêche ou lilas, lumière en haut à gauche ; dégradé pour les étapes.</p><div class="demo" style="margin-top:14px"><span class="bub p" aria-hidden="true">◷</span><span class="bub l" aria-hidden="true">♡</span><span class="bub g" aria-hidden="true">✓</span><span class="step">1</span><span class="step">2</span><span class="step">3</span></div></div>
+      <div class="card"><h3>Photo emboîtée</h3><p class="lead" style="font-size:15px">Fond pêche ou lilas, tourné de 2 à 3 degrés, qui dépasse de la photo.</p><div class="demo"><span class="emb" aria-hidden="true"><span></span></span></div></div>
+    </div>
+    <div class="feature">
+      <h3>Découvrir et la carte de rendez-vous</h3>
+      <p class="lead">Une seule carte de rendez-vous : photo, date, lieu, gamme, places libres, pastille d'état. Grille sur ordinateur, lignes regroupées par jour sur téléphone ; complet = noir et blanc.</p>
+      <div class="shots">
+        <figure><div class="shot"><img src="imgch/decouvrir-d.jpg" alt="Découvrir sur ordinateur" loading="lazy"></div><figcaption>Ordinateur</figcaption></figure>
+        <figure><div class="shot phone"><img src="imgch/decouvrir-m.jpg" alt="Découvrir sur téléphone" loading="lazy"></div><figcaption>Téléphone</figcaption></figure>
+      </div>
+    </div>
+    <div class="feature">
+      <h3>Les badges des stores</h3>
+      <p class="lead">Logo Apple ou Google Play, « Bientôt sur » tant que l'application n'est pas publiée.</p>
+      <div class="shots">
+        <figure><div class="shot"><img src="imgch/app-d.jpg" alt="Aperçu de l'application et badges des stores" loading="lazy"></div><figcaption>Ordinateur</figcaption></figure>
+        <figure><div class="shot phone"><img src="imgch/app-m.jpg" alt="Aperçu de l'application sur téléphone" loading="lazy"></div><figcaption>Téléphone</figcaption></figure>
+      </div>
+    </div>
+    <div class="grid2" style="margin-top:24px">
+      <div class="card"><h3>Animation</h3><p class="lead" style="font-size:15px">À l'apparition, chaque bloc monte doucement en fondu au rythme du défilement. Rien n'est caché si l'appareil demande moins d'animations.</p></div>
+      <div class="card"><h3>Pied de page</h3><p class="lead" style="font-size:15px">Du crème au lilas ; pastille « Suivez-nous sur Instagram » sous le logo ; la signature manuscrite en bas.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="babs" class="plate voile" aria-labelledby="t-babs">
+  <div class="wrap">
+    <div class="plate-head"><span class="num">06</span><h2 id="t-babs">Les Babs</h2><p class="lead">Sept petits personnages, un par univers. Ils rendent le site chaleureux et remplissent les écrans vides : un écran vide n'est jamais une impasse.</p></div>
+    <div class="babs"><div class="bab"><img src="imgch/babs/wen.png" alt="Bab Wen" loading="lazy"><b>Wen</b><span><i style="background:linear-gradient(100deg,#ff6a4d,#c25be8)"></i>Rencontres · mascotte principale</span><span>aucun</span></div><div class="bab"><img src="imgch/babs/toast.png" alt="Bab Toast" loading="lazy"><b>Toast</b><span><i style="background:#E2553A"></i>Dîners</span><span>nœud papillon</span></div><div class="bab"><img src="imgch/babs/sprint.png" alt="Bab Sprint" loading="lazy"><b>Sprint</b><span><i style="background:#2F8A5A"></i>Sport et bien-être</span><span>bandeau</span></div><div class="bab"><img src="imgch/babs/pixel.png" alt="Bab Pixel" loading="lazy"><b>Pixel</b><span><i style="background:#C07A14"></i>Jeux</span><span>chapeau de fête</span></div><div class="bab"><img src="imgch/babs/doodle.png" alt="Bab Doodle" loading="lazy"><b>Doodle</b><span><i style="background:#B04A9A"></i>Ateliers</span><span>béret, taches de peinture</span></div><div class="bab"><img src="imgch/babs/scout.png" alt="Bab Scout" loading="lazy"><b>Scout</b><span><i style="background:#4650C8"></i>Sorties</span><span>lunettes de soleil</span></div><div class="bab"><img src="imgch/babs/memo.png" alt="Bab Memo" loading="lazy"><b>Memo</b><span><i style="background:#1F7F8C"></i>Culture et apprentissage</span><span>lunettes rondes</span></div></div>
+    <div class="grid2" style="margin-top:22px">
+      <div class="card"><h3>Le dessin</h3><ul class="rules"><li>Une arche simple, deux petits pieds, une étincelle au-dessus de la tête ; visage sur le corps, joues roses, pas de bras.</li><li>Style international : pas de motif marocain, aucun texte dans le dessin (rien à traduire).</li><li>Humeurs : content, ravi, fête, complice, surpris, endormi, perdu, gardien, patient.</li><li>Une catégorie créée plus tard prend Wen.</li></ul></div>
+      <div class="card"><h3>Où ils apparaissent</h3><ul class="rules"><li><b>États vides</b> : pas encore de sortie, d'avis, de favori, de facture, de notification ; recherche sans résultat ; page introuvable.</li><li><b>Petites touches</b> : à côté de quelques titres de l'accueil, et la lignée « Votre place » avec sa légende manuscrite.</li><li>Fichiers : kit presse du site (SVG et PNG) ; code : <code>components/brand/bab*.tsx</code>.</li></ul></div>
+    </div>
+    <div class="shots" style="margin-top:22px">
+      <figure><div class="shot"><img src="imgch/babs-lignee-d.jpg" alt="La lignée des Babs « Votre place » sur l'accueil" loading="lazy"></div><figcaption>Accueil · la lignée « Votre place »</figcaption></figure>
+      <figure><div class="shot phone"><img src="imgch/babs-lignee-m.jpg" alt="La lignée des Babs sur téléphone" loading="lazy"></div><figcaption>Téléphone</figcaption></figure>
+    </div>
+    <figure style="margin-top:18px"><div class="shot"><img src="imgch/babs-vide-d.jpg" alt="État vide de la page Avis avec Toast" loading="lazy"></div><figcaption>État vide · page Avis (Toast et ses étoiles)</figcaption></figure>
+  </div>
+</section>
+
+<section id="mots" class="plate" aria-labelledby="t-mots">
+  <div class="wrap">
+    <div class="plate-head"><span class="num">07</span><h2 id="t-mots">Les mots</h2><p class="lead">La direction artistique change le style, jamais le contenu : on garde les vrais textes.</p></div>
+    <div class="words">
+      <div class="do"><b>On écrit</b>« en solo », « inscrits » · « l'addition » se règle sur place · « Abonnement » · Tables, Activités, Événements · 35 DH en ligne</div>
+      <div class="dont"><b>On évite</b>Le point médian (« inscrit·es ») · « le repas » pour l'addition · le ton niais · Wenzy présenté comme une application de rencontre</div>
+    </div>
+  </div>
+</section>
+
+<footer class="end">
+  <div class="wrap">
+    <p class="lead">Version écrite de cette charte dans le dépôt : <code>docs/3-marque-et-design.md</code>.</p>
+    <p class="sig grad" style="margin-top:10px">Your people are out there.</p>
+  </div>
+</footer>
+</body>
+</html>

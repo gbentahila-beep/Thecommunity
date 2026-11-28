@@ -10,4 +10,6 @@ Cinq documents, tenus à jour avec le site :
 | [4 — À faire](4-a-faire.md) | Ce qu'il reste à fournir ou à brancher avant l'ouverture au public |
 | [5 — Journal des décisions](5-journal.md) | Les grandes étapes depuis le 7 novembre |
 
+**Charte illustrée** (captures du site, couleurs, Babs) : [`charte/index.html`](charte/index.html). Téléchargez le dossier `charte` et ouvrez `index.html` dans un navigateur.
+
 Les anciens documents, maquettes, captures et fichiers de marque sont conservés dans la branche GitHub **`archive`**.
